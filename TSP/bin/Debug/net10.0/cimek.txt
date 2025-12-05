@@ -1,0 +1,37 @@
+1;Külső Fehérvári út 1, Győr, 9028
+2;Csortos Gyula utca 8, Győr, 9028
+3;Győr, Máté Mária u., 9028
+4;Győr, Tihanyi Árpád út 87, 9023
+5;Kiskút liget, Győr, 9027
+6;Csavargyár u. 27., Győr, 9027
+7;Kiskúti út 38, Győr, 9027
+8;Tompa u. 41-35, Győr, 9027
+9;Kossuth Lajos u. 10-20, Győr, 9025
+10;Bercsényi liget 18-20, Győr, 9025
+11;Bercsényi liget 87, Győr, 9025
+12;Győr, Köztelek u. 4-6, 9025
+13;Kígyó u., Győr, 9025
+14;Fenyőszer u. 27, Győr, 9030
+15;Kenus u. 8-12, Győr, 9026
+16;Kenus u., Győr, 9026
+17;Mészáros Lőrinc u. 9, Győr, 9023
+18;Szigethy Attila út 71, Győr, 9023
+19;Bán Aladár u. 25, Győr, 9023
+20;Ifjúság krt. 51-57, Győr, 9023
+21;Török István u., Győr, 9023
+22;Győr, Szigethy Attila út 53, 9023
+23;Ikva u. 28-32, Győr, 9024
+24;Borsos Miklós u., Győr, 9024
+25;Mécs László u., Győr, 9024
+26;Győr, 9024 Örkény István u.
+27;Győr, Örkény István u. 8 10, 9024
+28;Achilles park út, Győr, 9012
+29;Epres u. 12, Győr, 9012
+30;Mécs László u. 32, Győr, 9024
+31;Ikva u. 70, Győr, 9024
+32;Gerence út, Győr, 9024
+33;Győr, Répce u. 51, 9024
+34;Cuha u. 36, Győr, 9024
+35;Győr, Lepke u. 41-39, 9028
+36;Győr, Zöld utca, Soproni út, Győr, 9028
+37;Szőnyi Márton u. 31, Győr, 9028

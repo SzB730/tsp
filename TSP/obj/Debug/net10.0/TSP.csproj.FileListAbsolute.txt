@@ -1,0 +1,14 @@
+/Users/baszirko/Documents/dev/tsp/TSP/bin/Debug/net10.0/TSP
+/Users/baszirko/Documents/dev/tsp/TSP/bin/Debug/net10.0/TSP.deps.json
+/Users/baszirko/Documents/dev/tsp/TSP/bin/Debug/net10.0/TSP.runtimeconfig.json
+/Users/baszirko/Documents/dev/tsp/TSP/bin/Debug/net10.0/TSP.dll
+/Users/baszirko/Documents/dev/tsp/TSP/bin/Debug/net10.0/TSP.pdb
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.AssemblyInfoInputs.cache
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.AssemblyInfo.cs
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.csproj.CoreCompileInputs.cache
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.dll
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/refint/TSP.dll
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.pdb
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/TSP.genruntimeconfig.cache
+/Users/baszirko/Documents/dev/tsp/TSP/obj/Debug/net10.0/ref/TSP.dll
